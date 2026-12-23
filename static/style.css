@@ -1,0 +1,134 @@
+/* ---------- Mise en page générale ---------- */
+body{
+    font-family: "Open Sans", Calibri, Carlito, sans-serif;
+    font-size: 14px;
+    color: #222;
+}
+
+#container{
+    width: 80%;
+    min-width: 1000px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+}
+
+/* ---------- Formulaires ---------- */
+#form_container, #form_edit_container{
+    padding: 10px;
+}
+
+.form_group{
+    display: inline-block;
+}
+
+.form_label{
+    font-weight: bold;
+}
+
+.form_field{
+    width: 170px;
+    height: 32px;
+    box-sizing: border-box;
+}
+
+/* ---------- Boutons ---------- */
+.btn-add{
+    background-color:#00b300;
+    height:32px;
+    cursor:pointer;
+    border:0px;
+    color:white;
+    font-weight: bold;
+}
+
+.btn-actualiser{
+    background-color:black;
+    height:32px;
+    cursor:pointer;
+    border:0px;
+    color:white;
+    font-weight: bold;
+}
+
+.btn-del{
+    background-color:#ee0000;
+    height:32px;
+    cursor:pointer;
+    border:0px;
+    color:white;
+    font-weight: bold;
+    float:right;
+    margin-left:8px;
+}
+
+.btn-console{
+    background-color:#b8860b;
+    height:32px;
+    cursor:pointer;
+    border:0px;
+    color:white;
+    font-weight: bold;
+    float:right;
+}
+
+#container_btn{
+    padding: 10px;
+    height: 32px;
+}
+
+/* ---------- Tableau ---------- */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+th{
+    background-color: #007fbf;
+    color: white;
+    padding: 9px;
+    border: 1px solid #ddd;
+}
+
+td{
+    padding: 9px;
+    border: 1px solid #ddd;
+}
+
+.col_number{
+    text-align:center;
+    width:10%;
+}
+
+.col_text{
+    width:35%;
+}
+
+td.col_text{
+    text-align:left;
+}
+
+.col_chkbox{
+    text-align:center;
+    width:5%;
+}
+
+.col_edit{
+    text-align:center;
+    width:10%;
+}
+
+/* ---------- Résumé ---------- */
+#summary{
+    background-color: #efefef;
+    display: flex;
+    padding: 0 10px;
+}
+
+#summary p{
+    margin: 10px 0;
+}
+
+#p1{
+    width: 74%;
+}
